@@ -1,4 +1,4 @@
-public class ReverseStringExample {
+public class ReverseString {
 
     // b) Method that takes a String and returns its reverse
     public static String reverseString(String input) {
